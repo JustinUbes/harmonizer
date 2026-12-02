@@ -12,6 +12,9 @@ updates:
       # Ignore major version bumps for core RN/Expo packages to avoid breaking changes
       - dependency-name: "expo"
         update-types: ["version-update:semver-major"]
+      # expo-* packages share the SDK's major version; a major bump means a different SDK
+      - dependency-name: "expo-*"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "react"
         update-types: ["version-update:semver-major"]
       # These versions are set by the Expo SDK; minor and major bumps arrive with an SDK upgrade
