@@ -26,7 +26,7 @@
     "@react-navigation/drawer": "^7.13.6",
     "@react-navigation/native": "^7.3.14",
     "@reduxjs/toolkit": "^2.13.0",
-    "expo": "~57.0.0",
+    "expo": "~57.0.34",
     "expo-asset": "~57.0.18",
     "expo-audio": "~57.0.5",
     "expo-av": "~16.0.8",
